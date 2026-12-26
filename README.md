@@ -1,8 +1,8 @@
 # Kitchen Perfumery: Coffee-Vanilla, Inspired-By
 
 ![make.fun](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4.svg)
-![submissions](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/submissions.svg)
-![score](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/score.svg)
+![Rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/rayarvan77/kitchen-perfumery-black-b10415b4/rank.svg)
+![Reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/rayarvan77/kitchen-perfumery-black-b10415b4/reward.svg)
 
 An original small-batch recipe written for [make.fun](https://make.fun):
 https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4
